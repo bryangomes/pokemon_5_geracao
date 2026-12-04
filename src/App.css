@@ -1,0 +1,37 @@
+header h1 {
+  color: #dc3545;
+  font-weight: bold;
+  font-size: 36px;
+}
+
+header p {
+  color: #555;
+  font-size: 18px;
+}
+
+.card {
+  border: none;
+  border-radius: 15px;
+  transition: 0.3s;
+  overflow: hidden;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card img {
+  width: 100%;
+  height: 170px;
+  object-fit: contain;
+  padding: 10px;
+}
+
+.card-body h5 {
+  font-weight: bold;
+  color: #dc3545;
+}
+
+.card-body p {
+  margin-bottom: 8px;
+}
